@@ -1,4 +1,4 @@
-const BASE_URL = process.env.NEXT_PUBLIC_API_URL || "";
+const BASE_URL = process.env.NEXT_PUBLIC_API_URL + "/api/v1";
 
 // 👉 If your backend uses /api/v1, uncomment this:
 // const BASE_URL = process.env.NEXT_PUBLIC_API_URL! + "/api/v1";
